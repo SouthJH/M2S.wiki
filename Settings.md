@@ -1,5 +1,7 @@
-development settings
-    OS:             windows 10
-    CPU:            
-    GPU:            
-    CUDA toolkit:   cuda-9.2
+## Development Settings
+* Windows 10
+* NVIDIA graphic driver
+* Cuda 9.2 toolkit  
+> https://developer.nvidia.com/cuda-downloads  
+
+* Visual Studio 2017
