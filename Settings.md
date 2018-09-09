@@ -14,7 +14,7 @@
 1.  링커  
     1.  일반  
         * 추가 라이브러리 디렉터리  
-        C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v9.2\lib\Win32
+        (your path)\NVIDIA GPU Computing Toolkit\CUDA\v9.2\lib\Win32
     1.  입력  
         * 추가 종속성
         OpenCL.lib
