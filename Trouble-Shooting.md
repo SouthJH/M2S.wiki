@@ -3,5 +3,5 @@
 > 디버그 > 옵션 > 디버깅 > 기호 > 기호 파일(.pdb) 위치(s) > Microsoft 기호 서버 체크
 
 ## M2S
-1. _clBuildProgram Error(CL_BUILD_PROGRAM_FAILURE): source file is not valid UTF-8_
-> 
+1. _clBuildProgram Error (CL_BUILD_PROGRAM_FAILURE): source file is not valid UTF-8_
+> fopen(file_name, "r"); -> fopen(file_name, "rb");
