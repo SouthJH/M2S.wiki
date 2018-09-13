@@ -4,5 +4,5 @@
 
 ## M2S
 1. _clBuildProgram Error (CL_BUILD_PROGRAM_FAILURE): source file is not valid UTF-8_
-> To your kernel source code for clCreateProgramWithSource parameter
+> To your kernel source code for clCreateProgramWithSource parameter  
 open your kernel.cl file with fopen(file_name, "rb"), not fopen(file_name, "r")
