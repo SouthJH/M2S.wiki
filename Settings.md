@@ -6,7 +6,7 @@
 
 * Visual Studio 2017
 
-## Visual Studio Settings
+## Visual Studio Project Settings
 1. C/C++  
     1. 일반  
         * 추가 포함 디렉터리  
