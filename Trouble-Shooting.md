@@ -9,4 +9,5 @@ open your kernel.cl file with fopen(file_name, "rb"), not fopen(file_name, "r")
 
 2. _OpenCL is not available: 갑자기 OpenCL이 동작하지 않을 때_
 >Graphic Driver, CUDA toolkit 재설치 후 재부팅 해도 해결 안 됨  
-모니터 출력을 CPU 내장 그래픽카드로 바꾼 후 재부팅 후 다시 동작됨  -->  아직 이유를 모르겠음
+모니터 출력을 CPU 내장 그래픽카드로 바꾼 후 재부팅 후 다시 동작  
+(이렇게 하니 CUDA가 동작을 안 함. 이유 불분명)
